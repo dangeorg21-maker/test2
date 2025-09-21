@@ -1,0 +1,6 @@
+{
+  "salt": "qn-fallback",
+  "hashes": [],
+  "count": 0,
+  "algorithm": "sha256(salt+code)"
+}
